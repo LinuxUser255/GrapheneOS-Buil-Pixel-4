@@ -1,6 +1,6 @@
 # GrapheneOS for Pixel 4 (flame) - Unofficial Build Guide
 
-**Status:** Living Document | **Device:** End-of-Life | **Last Updated:** 2025-11-06
+**Status:** Living Document | **Device:** End-of-Life
 
 ## ⚠️ Important Disclaimer
 
