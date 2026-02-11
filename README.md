@@ -1,14 +1,26 @@
-# GrapheneOS for Pixel 4 (flame) - Unofficial Build Guide
+
+<div align="center">
+
+## GrapheneOS for Pixel 4 (flame) - Unofficial Build Guide
+
+![GrapheneOS-Logo-Scaled.png](images/GrapheneOS-Logo-Scaled.png)
 
 **Status:** Living Document | **Device:** End-of-Life
 
-## ⚠️ Important Disclaimer
+</div>
+
+⚠️ Important Disclaimer
+
+- **This was a personal project. Experimenting**
+
+<br>
 
 - **Pixel 4/4 XL (flame/coral) are end-of-life devices**
 - No firmware, vendor blob, or bootloader security updates
 - GrapheneOS upstream no longer supports these devices
 - This guide is **purely for personal experimentation and learning**
 - You are responsible for maintaining your own builds and security
+- See the Build Guide and Shell Script for details, (in this repo).
 
 ## What This Guide Covers
 
@@ -136,4 +148,3 @@ lunch aosp_flame-user
 m -j$(nproc) target-files-package otatools
 
 # 10. Sign and package (see full guide for complete commands)
-

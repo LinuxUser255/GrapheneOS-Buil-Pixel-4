@@ -1,0 +1,195 @@
+# GrapheneOS Build - .gitignore
+
+# ========================================
+# Android Build System
+# ========================================
+
+# Build outputs
+out/
+*.img
+*.zip
+target/
+obj/
+gen/
+bin/
+build/
+.repo/
+
+# AOSP/LineageOS build artifacts
+*.odex
+*.dex
+*.apk
+*.ap_
+*.class
+
+# Signing keys (CRITICAL - Never commit!)
+*.pk8
+*.pem
+*.jks
+*.keystore
+platform.x509.pem
+platform.pk8
+releasekey.*
+testkey.*
+
+# ========================================
+# GrapheneOS Specific
+# ========================================
+
+# Device images and builds
+*.tar
+*.tar.gz
+*.tar.xz
+*-factory-*.zip
+*-ota-*.zip
+*-img-*.zip
+
+# Fastboot files
+fastboot
+adb
+
+# ========================================
+# Python
+# ========================================
+
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# ========================================
+# Build Tools & Dependencies
+# ========================================
+
+# Downloaded SDKs and toolchains
+prebuilts/
+toolchain/
+ndk/
+sdk/
+
+# Repo tool
+.repo.tmp/
+.repo.cache/
+
+# ccache
+.ccache/
+
+# ========================================
+# OS & Editor Files
+# ========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# IntelliJ/Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+.gradle/
+local.properties
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ========================================
+# Logs & Temporary Files
+# ========================================
+
+# Log files
+*.log
+logs/
+*.log.*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.orig
+*.cache
+
+# ========================================
+# Documentation & Notes
+# ========================================
+
+# Personal notes (optional - uncomment if needed)
+# notes/
+# TODO.md
+# SCRATCH.md
+
+# ========================================
+# Large Downloads
+# ========================================
+
+# Downloaded images/files
+downloads/
+*.iso
+
+# ========================================
+# Testing & Development
+# ========================================
+
+# Test outputs
+test-results/
+coverage/
+
+# Debug symbols
+*.sym
+
+# ========================================
+# Security & Credentials
+# ========================================
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# SSH keys
+id_rsa
+id_rsa.pub
+*.pem
+
+# API keys and secrets
+secrets/
+credentials/
+*.credentials
+
+# ========================================
+# Custom Exceptions
+# ========================================
+
+# Add specific files you want to track below with !
+# Example:
+# !important-script.sh

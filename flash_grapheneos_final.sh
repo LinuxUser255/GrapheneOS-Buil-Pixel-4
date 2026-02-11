@@ -9,7 +9,7 @@ echo "GrapheneOS Flashing Script for Pixel 4 (flame) - Final"
 echo "======================================================="
 echo ""
 
-# Check if we're in the right directory
+# Check if in the correct directory
 if [ ! -d "flame-factory" ]; then
     echo "Error: flame-factory directory not found!"
     exit 1
